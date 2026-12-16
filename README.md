@@ -10,7 +10,12 @@ and leaves `vendor/lineage` unchanged.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-  <project path="vendor/henshin" name="Xtra-Manager-Software/android_vendor_henshin_os" remote="github" revision="main" />
+  <remote name="henshin" fetch="https://github.com/Xtra-Manager-Software" />
+  <remove-project name="LineageOS/android_packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="henshin" revision="lineage-24-ios" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+  <remove-project name="LineageOS/android_packages_apps_SettingsIntelligence" />
+  <project path="packages/apps/SettingsIntelligence" name="android_packages_apps_SettingsIntelligence" remote="henshin" revision="lineage-24-ios" groups="pdk-fs" />
+  <project path="vendor/henshin" name="android_vendor_henshin_os" remote="henshin" revision="main" />
 </manifest>
 ```
 
