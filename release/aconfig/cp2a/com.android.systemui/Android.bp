@@ -1,0 +1,10 @@
+// SPDX-FileCopyrightText: 2026 Gustyx-Power
+// SPDX-License-Identifier: GPL-3.0-only
+
+aconfig_values {
+    name: "aconfig-values-henshin-cp2a-com.android.systemui-all",
+    package: "com.android.systemui",
+    srcs: [
+        "*_flag_values.textproto",
+    ],
+}

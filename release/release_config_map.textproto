@@ -1,0 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Gustyx-Power
+# SPDX-License-Identifier: GPL-3.0-only
+
+default_containers: "product"
+default_containers: "system"
+default_containers: "system_ext"
+default_containers: "vendor"

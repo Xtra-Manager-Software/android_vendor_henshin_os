@@ -1,0 +1,9 @@
+// SPDX-FileCopyrightText: 2026 Gustyx-Power
+// SPDX-License-Identifier: GPL-3.0-only
+
+aconfig_value_set {
+    name: "aconfig_value_set-henshin-cp2a",
+    srcs: [
+        "*/Android.bp",
+    ],
+}
